@@ -1,0 +1,16 @@
+{
+  "name": "the-reward-vault",
+  "version": "1.0.0",
+  "description": "Module 2 & 3: Reward Vault and Wave Factory",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile"
+  },
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "hardhat": "^2.22.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0"
+  }
+}
